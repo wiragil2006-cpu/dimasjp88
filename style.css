@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #0a001f, #1a0033, #2a0044);
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  padding: 15px;
+  background-attachment: fixed;
+}
+
+.page {
+  display: none;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Header Mewah */
+h1 {
+  font-size: 2.8em;
+  margin: 15px 0;
+  background: linear-gradient(90deg, #ffd700, #ffaa00, #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+}
+
+/* Tombol Premium */
+button {
+  background: linear-gradient(45deg, #ff00aa, #aa00ff);
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  margin: 8px 5px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 0 15px rgba(255, 0, 170, 0.6);
+  transition: all 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 0, 170, 0.9);
+}
+
+.big-btn {
+  width: 100%;
+  max-width: 320px;
+  padding: 18px;
+  font-size: 18px;
+  margin: 15px auto;
+  display: block;
+}
+
+/* Slot Container */
+.slot-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0...
